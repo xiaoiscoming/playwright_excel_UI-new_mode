@@ -1,0 +1,18 @@
+# Created by .ignore support plugin (hsz.mobi)
+log
+*/.pytest_cache
+reports/xml
+reports/html
+.pytest_cache
+.idea
+testcase/**/report
+demo*.py
+*.pyc
+record/__pycache__/
+common/__pycache__/
+report/*
+config/temp.yaml
+!.gitkeep
+/auth
+/video
+temp

@@ -1,0 +1,19 @@
+host: http://172.16.0.239/
+project: vms
+login_info:
+  - account:
+      username: admin
+      password: 123456
+  - account:
+      username: admin
+      password: 123456
+db_config:
+  host: 172.16.0.92
+  port: 5432
+  database: vms
+  user: muxiaoxiao
+  password: muxiaoxiao@123
+db_type: gauss
+#notice_info:
+#  url: https://oapi.dingtalk.com/robot/send1?access_token=...  # 钉钉机器人Webhook
+#  secret: SEC12ea38973bf08308a0e7ad7cea483d44e1004305406be3333b458f023a2ef04b  # 加签密钥
